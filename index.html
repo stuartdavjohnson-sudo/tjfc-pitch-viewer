@@ -55,6 +55,8 @@
 <style>
   header{border-bottom:none;background:linear-gradient(135deg,var(--accent) 0%,var(--accent2) 100%);box-shadow:var(--shadow);}
   .hd-inner{max-width:980px;margin:0 auto;padding:26px 16px 22px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:flex-end;justify-content:space-between;}
+  .hd-left{display:flex;align-items:center;gap:14px;}
+  .hd-logo{width:58px;height:58px;border-radius:50%;background:#fff;padding:4px;box-shadow:0 2px 8px rgba(0,0,0,0.25);flex-shrink:0;}
   .hd-title{font-family:var(--font-display);font-weight:700;font-size:clamp(28px,5vw,38px);line-height:1;letter-spacing:0.2px;text-wrap:balance;color:#fff;}
   .hd-sub{color:rgba(255,255,255,0.85);font-size:14.5px;margin-top:6px;max-width:56ch;}
   .hd-meta{display:flex;flex-direction:column;gap:4px;align-items:flex-end;font-size:13px;color:rgba(255,255,255,0.75);text-align:right;}
@@ -62,9 +64,12 @@
   @media (max-width:560px){.hd-meta{align-items:flex-start;text-align:left;}}
 </style>
 <div class="hd-inner">
-  <div>
-    <div class="hd-title">TJFC Pitch &amp; Fixtures</div>
-    <div class="hd-sub">One view of pitch allocations and league fixtures, pulled from the club's coaches hub and the Crowborough &amp; District league site.</div>
+  <div class="hd-left">
+    <img class="hd-logo" src="https://www.tjfc.co.uk/media/img/wix-setting-crest_url.png" alt="Tonbridge Junior FC crest" loading="lazy">
+    <div>
+      <div class="hd-title">TJFC Pitch &amp; Fixtures</div>
+      <div class="hd-sub">One view of pitch allocations and league fixtures, pulled from the club's coaches hub and the Crowborough &amp; District league site.</div>
+    </div>
   </div>
   <div class="hd-meta">
     <span class="asof" id="pitchStatus">Loading live pitch data…</span>
@@ -155,6 +160,39 @@
   <div id="trainingCard"></div>
 </section>
 
+<section id="parkingPanel">
+<style>
+  #parkingPanel{margin:28px 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 18px 16px;}
+  .pk-title{font-family:var(--font-display);font-weight:700;font-size:22px;margin-bottom:4px;}
+  .pk-note{color:var(--muted);font-size:13px;margin-bottom:14px;}
+  .pk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;}
+  .pk-card{padding:14px 16px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--bg);}
+  .pk-card-title{font-weight:700;font-size:14.5px;margin-bottom:3px;}
+  .pk-card-addr{font-size:12.5px;color:var(--muted);margin-bottom:8px;}
+  .pk-card-note{font-size:13px;}
+  .pk-warn{color:var(--away);font-weight:700;}
+</style>
+  <div class="pk-title">🅿️ Grounds &amp; parking</div>
+  <div class="pk-note">Where each home ground is and where to park — from the club's <a href="https://www.tjfc.co.uk/pitches" target="_blank" rel="noopener">pitches &amp; directions</a> page.</div>
+  <div class="pk-grid">
+    <div class="pk-card">
+      <div class="pk-card-title">Racecourse Sportsground</div>
+      <div class="pk-card-addr">5 The Slade, Tonbridge TN9 1HR</div>
+      <div class="pk-card-note"><span class="pk-warn">No parking next to the clubhouse.</span> Use Lower Castle Field, Sainsbury's or Iceland Supermarket car park and walk in.</div>
+    </div>
+    <div class="pk-card">
+      <div class="pk-card-title">Tonbridge Farm (Longmead)</div>
+      <div class="pk-card-addr">TN10 3JF</div>
+      <div class="pk-card-note">No parking notes published yet — follow signage on arrival.</div>
+    </div>
+    <div class="pk-card">
+      <div class="pk-card-title">Hadlow 3G</div>
+      <div class="pk-card-addr">TN11 0AL</div>
+      <div class="pk-card-note">Don't park in bays marked for buses only. EV chargers on site.</div>
+    </div>
+  </div>
+</section>
+
 <section id="resourcesPanel">
 <style>
   #resourcesPanel{margin:28px 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 18px 16px;}
@@ -200,6 +238,14 @@
     <a class="res-card" href="https://www.tjfc.co.uk/coaches" target="_blank" rel="noopener">
       <div class="res-card-title">🔑 Coaches hub sign-in</div>
       <div class="res-card-sub">Manager resources behind the club's own log-in</div>
+    </a>
+    <a class="res-card" href="https://docs.google.com/spreadsheets/d/1exZWRX2AWFk3RtK1OOElfDjnx1wFX4khGztSkINCa7w/edit?gid=265137707#gid=265137707" target="_blank" rel="noopener">
+      <div class="res-card-title">📅 Training slots 2026/27</div>
+      <div class="res-card-sub">This season's training slot allocations by team</div>
+    </a>
+    <a class="res-card" href="https://fulltime-admin.thefa.com/" target="_blank" rel="noopener">
+      <div class="res-card-title">🏆 FA Full-Time sign-in</div>
+      <div class="res-card-sub">Where managers log in to submit match results</div>
     </a>
   </div>
 </section>
@@ -368,6 +414,9 @@
   // Racecourse Sportsground pitch plan — captured from the club's own pitch-map tool
   // (tjfc.co.uk/pitches/racecourse) on 30 Dec 2026. Pitch x/y/w/h/rot are pixel positions
   // on the base map image below, used to zoom into and highlight the right pitch.
+  const RACECOURSE_ADDRESS = "Racecourse Sportsground, 5 The Slade, Tonbridge TN9 1HR";
+  const RACECOURSE_PARKING = "No parking next to the clubhouse — use Lower Castle Field, Sainsbury's or Iceland Supermarket car park and walk in.";
+
   const PITCH_MAP = {
     mapImage: "https://www.tjfc.co.uk/media/pitch/racecourse-map.jpg",
     mapW: 2422, mapH: 2458,
@@ -460,6 +509,37 @@
       const w3wLink = p.w3w ? ` · <a href="https://what3words.com/${encodeURIComponent(p.w3w)}" target="_blank" rel="noopener">what3words ↗</a>` : "";
       return `<div class="pitch-info-row"><strong>${esc(p.id)}</strong>${sc ? ` — ${esc(sc.fmt)}, ${esc(sc.size)}m` : ""}${w3wLink}</div>`;
     }).join("");
+  }
+
+  function buildParentMessage(teamName, dateDisplay, badge, cat, fx, note, pitchIds){
+    const lines = ["Hi All,", ""];
+    lines.push(`${teamName} — ${dateDisplay} (${badge.label})`);
+    lines.push(`Kick-off: ${cat.time || "TBC"}`);
+    if(cat.status === "home"){
+      lines.push(`Venue: ${RACECOURSE_ADDRESS}`);
+      if(cat.pitch) lines.push(`Pitch: ${cat.pitch}`);
+      if(pitchIds.length){
+        pitchIds.forEach(id=>{
+          const p = PITCH_BY_ID.get(id);
+          if(!p) return;
+          lines.push(p.w3w ? `What3Words (${p.id}): ///${p.w3w} — https://what3words.com/${encodeURIComponent(p.w3w)}` : `What3Words (${p.id}): [add What3Words]`);
+        });
+      } else {
+        lines.push("What3Words: [add What3Words]");
+      }
+      lines.push(`Parking: ${RACECOURSE_PARKING}`);
+    } else if(cat.status === "away"){
+      lines.push(`Venue: ${fx ? fx.venue : (cat.pitch || "TBC — away")}`);
+      lines.push("What3Words: [add What3Words]");
+      lines.push("Parking: [add parking info]");
+    } else if(cat.status === "postponed"){
+      lines.push("This match has been postponed.");
+    }
+    if(fx) lines.push(`Opponent: vs ${fx.tonbridgeAway ? fx.home : fx.away}`);
+    if(note) lines.push(`Note: ${note}`);
+    lines.push("");
+    lines.push("See you there!");
+    return lines.join("\n");
   }
 
   function buildFullPitchMapSVG(){
@@ -672,16 +752,12 @@
           fxHtml = `<div class="fx-match">vs ${esc(fx.tonbridgeAway ? fx.home : fx.away)} · ${esc(fx.venue)}</div>`;
         }
         const dateDisplay = dateObj ? dateObj.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"}) : w.label;
+        const pitchIds = (cat.status==="home") ? matchPitchIds(cat.pitch) : [];
         let shareBtn = "";
         if(cat.status !== "blank"){
-          const parts = [`${team.name} — ${dateDisplay}: ${badge.label}`];
-          if(cat.pitch) parts.push(`Pitch ${cat.pitch}`);
-          if(cat.time) parts.push(`KO ${cat.time}`);
-          if(fx) parts.push(`vs ${fx.tonbridgeAway ? fx.home : fx.away} @ ${fx.venue}`);
-          if(w.note) parts.push(w.note);
-          shareBtn = `<button type="button" class="copy-btn" data-text="${esc(parts.join(" · "))}">Copy for parents</button>`;
+          const msg = buildParentMessage(team.name, dateDisplay, badge, cat, fx, w.note, pitchIds);
+          shareBtn = `<button type="button" class="copy-btn" data-text="${esc(msg)}">Copy for parents</button>`;
         }
-        const pitchIds = (cat.status==="home") ? matchPitchIds(cat.pitch) : [];
         const mapToggle = pitchIds.length ? `<details class="pitch-toggle">
             <summary>📍 ${pitchIds.length>1?"View pitches":"View pitch"} on the Racecourse map</summary>
             ${pitchInfoLine(pitchIds)}
