@@ -96,6 +96,10 @@
     <div class="label" style="margin-bottom:8px;">Teams shown (tap to toggle — Bulls &amp; Bears are your U7 squads)</div>
     <div id="teamChips"></div>
   </div>
+  <details class="pitch-toggle" id="fullMapToggle">
+    <summary>📍 View the Racecourse Sportsground pitch map</summary>
+    <div id="fullPitchMap"></div>
+  </details>
 </section>
 
 <section id="scheduleArea"></section>
@@ -402,6 +406,12 @@
     }).join("");
   }
 
+  function buildFullPitchMapSVG(){
+    return `<svg viewBox="0 0 ${PITCH_MAP.mapW} ${PITCH_MAP.mapH}" class="pitch-mini-map" role="img" aria-label="Racecourse Sportsground full pitch map">
+      <image href="${PITCH_MAP.mapImage}" x="0" y="0" width="${PITCH_MAP.mapW}" height="${PITCH_MAP.mapH}" preserveAspectRatio="xMidYMid slice"/>
+    </svg>`;
+  }
+
   let state = { day:"Saturday", data:{Saturday:null, Sunday:null}, selected:new Set(PINNED), search:"", upcomingOnly:true };
 
   function dateKeyFromLabel(label){
@@ -566,14 +576,27 @@
     area.innerHTML = "";
     if(!data) return;
     const today = new Date(); today.setHours(0,0,0,0);
-    const teams = data.teams.filter(t=>state.selected.has(t.name));
-    if(teams.length===0){
+    const selectedNames = Array.from(state.selected).sort((a,b)=>{
+      const pa = PINNED.includes(a), pb = PINNED.includes(b);
+      if(pa && !pb) return -1;
+      if(pb && !pa) return 1;
+      return a.localeCompare(b);
+    });
+    if(selectedNames.length===0){
       area.innerHTML = '<div class="empty">Pick a team above to see its pitch allocations.</div>';
       return;
     }
-    teams.forEach(team=>{
+    const otherDay = state.day === "Saturday" ? "Sunday" : "Saturday";
+    selectedNames.forEach(name=>{
+      const team = data.teams.find(t=>t.name===name);
       const card = document.createElement("div");
       card.className = "team-card";
+      if(!team){
+        card.innerHTML = `<div class="team-card-head">${esc(name)}</div>
+          <div class="empty-sub">Not listed in the ${esc(state.day)} sheet — this team may only play on ${esc(otherDay)}s. Try the ${esc(otherDay)} tab above.</div>`;
+        area.appendChild(card);
+        return;
+      }
       const weeksHtml = team.weeks.map(w=>{
         const dateObj = dateKeyFromLabel(w.label);
         if(state.upcomingOnly && dateObj && dateObj < today) return "";
@@ -710,6 +733,9 @@
     if(!btn) return;
     copyText(btn, btn.dataset.text);
   });
+
+  document.getElementById("fullPitchMap").innerHTML = buildFullPitchMapSVG() +
+    `<div class="pitch-map-link"><a href="${PITCH_MAP.pageUrl}" target="_blank" rel="noopener">Open the club's full interactive map &amp; parking info ↗</a></div>`;
 
   renderFixturesTable();
   renderTraining();
