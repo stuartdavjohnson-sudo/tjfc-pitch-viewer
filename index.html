@@ -180,7 +180,7 @@
   // Fallback pitch allocation data, captured 7 Dec 2026, used only if the live fetch fails.
   const FALLBACK_CSV = {
     Saturday: `"Team Pitch Referee","Date ","","","","","","","","","","","","","","","","","","","","","","","",""
-"","5-Sep","12-Sep","19-Sep","26-Sep","3-Oct","10-Oct","17-Oct","24-Oct","31-Oct","7-Nov","14-Nov","21-Nov","28-Nov","5-Dec","12-Dec","19-Dec","26-Dec","2-Jan","9-Jan","16-Jan","23-Jan","30-Jan","","",""
+"","5-Sep","12-Sep","19-Sep","26-Sep","3-Oct","10-Oct","17-Oct","24-Oct","31-Oct","7-Nov","14-Nov","21-Nov","28-Nov","5-Dec","12-Dec","19-Dec","26-Dec","2-Jan","","","","","","",""
 "Boston Bulls","","","MF58","","MF58","","Away","","","MF58","","","Away","","","","","","","","","","","",""
 "Chicago Bears","","","MF58","","MF58","","Away","","","MF58","","","Away","","","","","","","","","","","",""
 "Dallas Cowboys ","","","MF59","","","","MF59","","","Away","","","MF59","","","","","","","","","","","",""
@@ -199,84 +199,81 @@
 "Spartans","","","Away","","MF54","","Away","","Away","","Away","MF51 Friendly ","Away","","","","","","","","","","","",""
 "Trojans","","","MF52","","Away","","","","MF52","Away","Away","MF52","Away","","","","","","","","","","","",""
 "Zeus","","","MF54","","Away","","","","MF54","Away","Away","MF54","Away","","","","","","","","","","","",""
-"Beetles ","","MF75","","Away","","Away","","MF75","","","Away","Away","","MF75","","","","","","MF75","","","","",""
-"Fireflys","","MF77","","MF77","Away","","","MF77","","","Away","Away","","MF77","","","","","","Away","","","","",""
-"Grasshoppers ","","Away","","MF78","","Away","","Away","","","MF78","Away","MF78","MF76","","","","","","MF78","","","","",""
-"Hornets","","Away","","MF75","","Away","","MF78","","","MF77","Away","MF78","MF78","","","","","","Away","","","","",""
-"Mosquitoes ","","Away","","Away","","Away","MF76","","","","MF76","Away","","MF76 12noon","","","","","","MF76","","","","",""
-"Wasps","","Away","","MF76","","MF76","","Away","","","MF75","Away","","MF75 12noon","","","","","","MF77","","","","",""
-"Spitfires","Away","MF72","MF72","MF72","MF72","MF72","Away","MF72","","Away","Away","MF72","MF72","Away","Away","","","","","MF72","","","","",""
-"Tomcats","MF72","Away","Away","MF71 11am","MF71","Away","Away","MF71","","MF72","MF72","Away","Away","MF72","Away","","","","","???","","","","",""
-"Harriers","Away","MF71","Away","MF71 09:30am","Away","Away","MF71","Away","","MF71","MF71","Away","Away","MF71","Away","","","","","MF71","","","","",""
-"Phantoms","MF71","Away","MF71","Away","Away","MF71","MF72","Away","","Away","Away","MF71","MF71","Away","MF71","","","","","Away","","","","",""
-"Adult - Men","","F1","F1","Away","Away","Away","Away","Away","Away","F6","F6","Away","Away","Away","F6","","","","","Away","","","","",""`,
+"Beetles ","","MF75","","Away","","Away","","MF75","","","Away","Away","","MF75","","","","","","","","","","",""
+"Fireflys","","MF77","","MF77","Away","","","MF77","","","Away","Away","","MF77","","","","","","","","","","",""
+"Grasshoppers ","","Away","","MF78","","Away","","Away","","","MF78","Away","MF78","MF76","","","","","","","","","","",""
+"Hornets","","Away","","MF75","","Away","","MF78","","","MF77","Away","MF78","MF78","","","","","","","","","","",""
+"Mosquitoes ","","Away","","Away","","Away","MF76","","","","MF76","Away","","MF76 12noon","","","","","","","","","","",""
+"Wasps","","Away","","MF76","","MF76","","Away","","","MF75","Away","","MF75 12noon","","","","","","","","","","",""
+"Spitfires","Away","MF72","MF72","MF72","MF72","MF72","Away","MF72","","Away","Away","MF72","MF72","Away","Away","","","","","","","","","",""
+"Tomcats","MF72","Away","Away","MF71 11am","MF71","Away","Away","MF71","","MF72","MF72","Away","Away","MF72","Away","","","","","","","","","",""
+"Harriers","Away","MF71","Away","MF71 09:30am","Away","Away","MF71","Away","","MF71","MF71","Away","Away","MF71","Away","","","","","","","","","",""
+"Phantoms","MF71","Away","MF71","Away","Away","MF71","MF72","Away","","Away","Away","MF71","MF71","Away","MF71","","","","","","","","","",""
+"Adult - Men","","F1","F1","Away","Away","Away","Away","Away","Away","F6","F6","Away","Away","Away","F6","","","","","","","","","",""`,
     Sunday: `"Team Name Pitch Referee","Date ","","","","","","","","","","","","","","","","","","","","","","","",""
-"","6-Sep","13-Sep","20-Sep","27-Sep","4-Oct","11-Oct","18-Oct","25-Oct","1-Nov","8-Nov","15-Nov","22-Nov","29-Nov","6-Dec","13-Dec","20-Dec","27-Dec","3-Jan","10-Jan","17-Jan","24-Jan","31-Jan","7-Feb","14-Feb","21-Feb"
-"Novas","","Away","MF52","Away","MF52","MF52","","","Away","MF52","Away","MF52","MF52","Away","MF52","","","","Away","MF52","","","","",""
-"","","","","","","","","","","","","No Referee","No Referee","","","","","","","","","","","",""
+"","6-Sep","13-Sep","20-Sep","27-Sep","4-Oct","11-Oct","18-Oct","25-Oct","1-Nov","8-Nov","15-Nov","22-Nov","29-Nov","6-Dec","13-Dec","20-Dec","27-Dec","3-Jan","10-Jan","","","","","",""
+"Novas","","Away","MF52","Away","MF52","MF52","","","Away","MF52","Away","MF52","MF52","Away","MF52","","","","Away","","","","","",""
+"","","","","","","","","","","","","","No Referee","No Referee","","","","","","","","","","",""
 "Cosmos","","","Away","","MF54","MF54","Away","","","","","","","","","","","","","","","","","",""
 "Toronto Raptors","","","","","","","","","","","","","","","","","","","","","","","","",""
-"Blackhawks","MF75","Away","MF75","Away","MF75","Away","MF75","","","","MF75","Away","","Away","MF75","","","","Away","MF75","MF75","","","",""
-"","","","","","","","","","","","","","","","","","","","","No Referee","No Referee","","","",""
-"Apache","Away","MF77","Away","MF77","Away","MF77","Away","","","MF77","Away","","MF77 Friendly","MF77","Away","","","","MF77","Away","Away","","","",""
-"","","","","","","","","","","","","","No Referee","No Referee","","","","","No Referee","","","","","",""
-"Astros","","Away","Away","MF72","Away","MF72","Away","MF72","MF72","Away","MF72","Away","MF72","Away","MF72","Away","","","","Away","","","","",""
+"Blackhawks","MF75","Away","MF75","Away","MF75","Away","MF75","","","","MF75","Away","","Away","MF75","","","","Away","","","","","",""
+"Apache","Away","MF77","Away","MF77","Away","MF77","Away","","","MF77","Away","","MF77 Friendly","MF77","Away","","","","MF77","","","","","",""
+"","","","","","","","","","","","","","","No Referee","No Referee","","","","","","","","","","",""
+"Astros","","Away","Away","MF72","Away","MF72","Away","MF72","MF72","Away","MF72","Away","MF72","Away","MF72","Away","","","","","","","","",""
 "","","","","","","","","","","","","","No Referee","","No Referee","","","","","","","","","",""
-"Halos","","Away","MF71","MF71","Away","MF71","Away","MF71","Away","MF71","Away","MF71","MF78 Friendly","Away","MF71","","","","Away","MF71","","","","",""
-"","","","","","","","","","","","","No Referee","No Referee","","No Referee","","","","","No Referee","","","","",""
-"Navy","F3","Away","F3","F3 10:30am","Away","F3","F3","","F3","F3","Away","Away","F3","Away","Away","Longmead G","","","Away","Away","","","","",""
-"","","","","","","","","","","","","","Ollie Davis","","","Postponed","","","","","","","","",""
-"White","","F11","F10","F10 10:30am","Hadlow 12:00pm","Away","F9","","Away","Away","Away","Hadlow 10am","Away","F3","F3","","","","Away","F3","","","","",""
-"","","","","","","","","","","","","William Levett","","Ollie D","Jonny P","","","","","","","","","",""
-"Comets","","Longmead Pitch F","Away","F11 10:30","","F11","","Away","F11","Away","F11","Hadlow 10am","","F11","F12 - Training","","","","F11","Away","","","","",""
-"","","","","","","","","","","","","Matt Jeacock","","Marta L","","","","","","","","","","",""
-"Jedi","Away","F14","Away","Away","Away","F14","F12","","Away","F14","F12","F12","F12","Away","Away","Hadlow 10am","","","Away","","","","","",""
-"","","","","","","","","","","","","Marta Little","Laynnie","","","William Levett","","","","","","","","",""
-"Legionnaires","F14","Away","Away","F14 12noon","F14","Away","Away","","Away","Away","F14","F14","F14","Away","Away / F11","Away","","","F14","Away","","","","",""
-"","","","","","","","","","","","","Laynnie ","","","","","","","","","","","","",""
-"Titans","F12","F12","Away","F12 10am","Away","Away","Away","","Postponed","Away","Away","Away","Away","F12","","Hadlow 10am ","","","Away","F12","","","","",""
-"","","","","","","","","","","","","","","Laynnie","","Ollie D","","","","","","","","",""
-"Warriors","F10","Away","Away","Away","F10","Away","F10","","F10","Away","Away","Away","F10","F10","F10","Away","","","F10","F10","","","","",""
-"","","","","","","","","","","","","","","Steve L","Marta L","","","","","","","","","",""
-"Vulcans","","F9","Away","Longmead G 10:30am","Away","Longmead G","F11","Away","Longmead G","Longmead G","Longmead G","Away","Away","Longmead G","Longmead G","","","","","Away","","","","",""
-"","","","","","","","","","","","","","","","Laynnie","","","","","","","","","",""
-"Saxons","F2","Away","","F2 10:30am","Away","","","","F2","Away","F2","Away","F2","Away","F2","Hadlow 12noon","","F5 / F6","F2","","","","","",""
-"","","","","","","","","","","","","","Jack Jones","","Luke S","Marta L","","","","","","","","",""
+"Halos","","Away","MF71","MF71","Away","MF71","Away","MF71","Away","MF71","Away","MF71","MF78 Friendly","Away","MF71","","","","Away","","","","","",""
+"","","","","","","","","","","","","","No Referee","No Referee","","No Referee","","","","","","","","","",""
+"Navy","F3","Away","F3","F3 10:30am","Away","F3","F3","","F3","F3","Away","Away","F3","Away","Away","F3","","","Away","","","","","",""
+"","","","","","","","","","","","","","","Ollie Davis","","","","","","","","","","","",""
+"White","","F11","F10","F10 10:30am","Hadlow 12:00pm","Away","F9","","Away","Away","Away","Hadlow 10am","Away","F3","F3","","","","Away","","","","","",""
+"","","","","","","","","","","","","","William Levett","","Ollie D","","","","","","","","","","",""
+"Comets","","Longmead Pitch F","Away","F11 10:30","","F11","","Away","F11","Away","F11","Hadlow 10am","","F11","","","","","F11","","","","","",""
+"","","","","","","","","","","","","","Matt Jeacock","","Marta L","","","","","","","","","","",""
+"Jedi","Away","F14","Away","Away","Away","F14","F12","","Away","F14","F12","F12","F12","Away","Away","F12","","","Away","","","","","",""
+"","","","","","","","","","","","","","Marta Little","Laynnie","","","","","","","","","","","",""
+"Legionnaires","F14","Away","Away","F14 12noon","F14","Away","Away","","Away","Away","F14","F14","F14","Away","Away","Away","","","F14","","","","","",""
+"","","","","","","","","","","","","","Laynnie ","","","","","","","","","","","","",""
+"Titans","F12","F12","Away","F12 10am","Away","Away","Away","","Postponed","Away","Away","Away","Away","F12","","F14","","","Away","","","","","",""
+"","","","","","","","","","","","","","","","Laynnie","","","","","","","","","","",""
+"Warriors","F10","Away","Away","Away","F10","Away","F10","","F10","Away","Away","Away","F10","F10","F10","Away","","","F10","","","","","",""
+"","","","","","","","","","","","","","","","Steve L","","","","","","","","","","",""
+"Vulcans","","F9","Away","Longmead G 10:30am","Away","Longmead G","F11","Away","Longmead G","Longmead G","Longmead G","Away","Away","Longmead G","Longmead G","","","","","","","","","",""
+"Saxons","F2","Away","","F2 10:30am","Away","","","","F2","Away","F2","Away","F2","Away","F2","F2","","F5 / F6","F2","","","","","",""
+"","","","","","","","","","","","","","","Jack Jones","","","","","","","","","","","",""
 "Druids","Away","F2","Away","Away","F2","F2","Away","","Away","F2","Away","F2","","F2","Away","Away","","F5 / F6","Away","","","","","",""
-"","","","","","","","","","","","","Jack J","","Jonny P","","","","","","","","","","",""
-"Tigers","","F4","Away","F4 10:30am","Away","Away","","F2","","Away","F4","Away","Longmead F ","Away","F4","","","","","F4","","","","",""
-"","","","","","","","","","","","","","Jonny P","","Ollie D","","","","","","","","","",""
-"Leopards","","Away","F4","","Away","F4","F4","","","F4","Away","F4","F4","Away","Longmead F","","","","Longmead F","Away","","","","",""
-"","","","","","","","","","","","","Jonny P","Marta L","","Matt J","","","","","","","","","",""
-"Town","Away","F5 10am","Away","Away","Away","Away","","","Hadlow 2pm","","F5","Away","F1","Away","","","","","F1","F1","","","","",""
+"","","","","","","","","","","","","","Jack J","","Jonny P","","","","","","","","","","",""
+"Tigers","","F4","Away","F4 10:30am","Away","Away","","F2","","Away","F4","Away","Longmead F ","Away","F4","","","","","","","","","",""
+"","","","","","","","","","","","","","","Jonny P","","","","","","","","","","","",""
+"Leopards","","Away","F4","","Away","F4","F4","","","F4","Away","F4","F4","Away","Longmead F","","","","Longmead F","","","","","",""
+"","","","","","","","","","","","","","Jonny P","Marta L","","","","","","","","","","","",""
+"Town","Away","F5 10am","Away","Away","Away","Away","","","Hadlow 2pm","","F5","Away","F1","Away","","","","","F1","","","","","",""
 "","","","","","","","","","","","","","League Appt","","","","","","","","","","","",""
 "Lightning","F5","Away","F5 10am","F6 10am","Away","Away","F6 10am","","Away","F5","Away","F1","","F6","Away","","","","","","","","","",""
-"","","","","","","","","","","","","League Appt","","Andy K","","","","","","","","","","",""
-"Hunters","F1","Away","F1 12noon","F5 10am","Hadlow 2pm","Away","F5 10am","","Away","Hadlow 2pm ","F1","","Away","Away","Away","","","","F6","Away","","","","",""
-"Broncos","Away","F1","F1 10am","Away","F1","Away","Hadlow 12:00","","Away","F1","Away","Hadlow 2pm","Away","F1","","","","Away","Hadlow 2pm","Away","","","","",""
-"","","","","","","","","","","","","League Appt","","William L","","","","","","","","","","",""
-"Argonauts","Away","F6","Away","F5 12 noon ","Away","Away","Away","","F1","Away","Hadlow 2pm ","Away","F6","Away","F6","","","Away","Away","???","","","","",""
-"","","","","","","","","","","","","","Andy King","","William L","","","","","","","","","",""
+"","","","","","","","","","","","","","League Appt","","Andy K","","","","","","","","","","",""
+"Hunters","F1","Away","F1 12noon","F5 10am","Hadlow 2pm","Away","F5 10am","","Away","Hadlow 2pm ","F1","","Away","Away","Away","","","","F6","","","","","",""
+"Broncos","Away","F1","F1 10am","Away","F1","Away","Hadlow 12:00","","Away","F1","Away","Hadlow 2pm","Away","F1","","","","Away","Hadlow 2pm","","","","","",""
+"","","","","","","","","","","","","","League Appt","","William L","","","","","","","","","","",""
+"Argonauts","Away","F6","Away","F5 12 noon ","Away","Away","Away","","F1","Away","Hadlow 2pm ","Away","F6","Away","F6","","","Away","Away","","","","","",""
+"","","","","","","","","","","","","","Andy King","","","","","","","","","","","",""
 "Dynamos","F6","Away","Away","Away","Away","Away","Away","","Away","Away","Away","F6","Hadlow 2pm","Hadlow 2pm","Away","","","F1","F5","","","","","",""
-"","","","","","","","","","","","","League Appt","James Chandler","James C","","","","?????","","","","","","",""
-"Vipers","","","F6","Longmead B 10:30am","F6","","","","Away","Away","Postponed","Away","Away","Away","F1","","","","Away","F6","","","","",""
-"","","","","","","","","","","","","","","","Jack J","","","","","","","","","",""
-"Kestrels","Away","Longmead Pitch D","Away","Longmead D 10:30am","Longmead D","Away","Away","","Away","","Longmead Pitch D","Away","Longmead D","Longmead D","Longmead D","","","","Longmead D","Away","","","","",""
-"","","","","","","","","","","","","","League Appt","Jack J","League Appointed","","","","","","","","","",""
-"Buzzards","Longmead Pitch D","Away","Longmead Pitch D","Away","Away","Hadlow 2pm","Away","","Longmead Pitch D","Longmead Pitch D","Away","Longmead Pitch D","Away","Away","Longmead ","","","","Away","???","","","","",""
-"","","","","","","","","","","","","Andy K","","","League Appointed","","","","","","","","","",""
-"Tigeresses","","F5 12noon ","Away","F6 12noon","Away","","F1","","F4","Away","","F5","Away","F5","F5","","","","Away","F5","","","","",""
-"","","","","","","","","","","","","Samuel B","","Samuel Brett","Finlay F","","","","","","","","","",""
-"Adult - Women","","Away","F1 2pm","Away","F5 1pm","Away","Hadlow 2:00","Away","F1 1pm ","Away","Away","Away","F5 1pm","Away","Away","","","Away","Away","","F5","","","",""
+"","","","","","","","","","","","","","League Appt","James Chandler","James C","","","","","","","","","","",""
+"Vipers","","","F6","Longmead B 10:30am","F6","","","","Away","Away","Postponed","Away","Away","Away","F6 1pm","","","","Away","","","","","",""
+"Kestrels","Away","Longmead Pitch D","Away","Longmead D 10:30am","Longmead D","Away","Away","","Away","","Longmead Pitch D","Away","Longmead D","Longmead D","Longmead D","Away","","","Longmead D","","","","","",""
+"","","","","","","","","","","","","","League Appt","Jack J","","","","","","","","","","","",""
+"Buzzards","Longmead Pitch D","Away","Longmead Pitch D","Away","Away","Hadlow 2pm","Away","","Longmead Pitch D","Longmead Pitch D","Away","Longmead Pitch D","Away","Away","???","Longmead D","","","Away","","","","","",""
+"","","","","","","","","","","","","","Andy K","","","","","","","","","","","",""
+"Tigeresses","","F5 12noon ","Away","F6 12noon","Away","","F1","","F4","Away","","F5","Away","F5","F5","","","","Away","","","","","",""
+"","","","","","","","","","","","","","Samuel B","","Samuel Brett","","","","","","","","","","",""
+"Adult - Women","","Away","F1 2pm","Away","F5 1pm","Away","Hadlow 2:00","Away","F1 1pm ","Away","Away","Away","F5 1pm","Away","Away","","","Away","Away","","","","","",""
 "","","","","","","","","","","","","","League Appt","","","","","","","","","","","",""
-"KYL Under 13","Hadlow 10am","","F5 12noon","Away","Hadlow 10am","Away","Away","Hadlow 10am","Hadlow 10am","Away","Away","Away","Hadlow 10am","Away","Hadlow 10am","","","Away","Hadlow 10am","Away","","","","",""
-"","","","","","","","","","","","","","League Appt","","League Appt","","","","League Appointed","","","","","",""
-"KYL Under 14","Hadlow 12noon ","Away","Away","Away","","Away","Hadlow 10am","Hadlow 12noon","Hadlow 12noon","Away","Hadlow 12noon","Away","Hadlow 12noon","","Hadlow 12noon","","","F5 / F6","Hadlow 12noon ","Hadlow 12noon","","","","",""
-"","","","","","","","","","","","","","League Appt","","League Appt","","","","League Appointed","","","","","",""
-"KYL Under 16","Away","Away","","F1 10:30am","Away","Hadlow 10:00","Away","","Away","Hadlow 12noon","Away","Hadlow 12noon","","Hadlow 12noon","Hadlow 2pm","","","Hadlow 10am","Away","Hadlow 2pm","","","","",""
-"","","","","","","","","","","","","League Appt","","League Appointed","League Appt","","","League Appointed","","","","","","",""
-"Tandridge Under 12 ","","F3","Away","F14 10am","Away","Away","","","Away","Hadlow 10 am ","Hadlow 10am ","Away","Hadlow 10am","Hadlow 10am","Away","","","Away","","","","","","",""
-"","","","","","","","","","","","","","","Matt J","","","","","","","","","","",""`
+"KYL Under 13","Hadlow 10am","","F5 12noon","Away","Hadlow 10am","Away","Away","Hadlow 10am","Hadlow 10am","Away","Away","Away","Hadlow 10am","Away","Hadlow 10am","","","Away","Hadlow 10am","","","","","",""
+"","","","","","","","","","","","","","League Appt","","","","","","","","","","","",""
+"KYL Under 14","Hadlow 12noon ","Away","Away","Away","","Away","Hadlow 10am","Hadlow 12noon","Hadlow 12noon","Away","Hadlow 12noon","Away","Hadlow 12noon","","Hadlow 12noon","","","F5 / F6","Hadlow 12noon Friendly","","","","","",""
+"","","","","","","","","","","","","","League Appt","","","","","","","","","","","",""
+"KYL Under 16","Away","Away","","F1 10:30am","Away","Hadlow 10:00","Away","","Away","Hadlow 12noon","Away","Hadlow 12noon","","Hadlow 12noon","Hadlow 2pm","","","Hadlow 10am","Away","","","","","",""
+"","","","","","","","","","","","","","League Appt","","League Appointed","","","","","","","","","","",""
+"Tandridge Under 12 ","","F3","Away","F14 10am","Away","Away","","","Away","Hadlow 10 am ","Hadlow 10am ","Away","Hadlow 10am","Hadlow 10am","Away","","","","","","","","","",""
+"","","","","","","","","","","","","","","Matt J","","","","","","","","","","","",""`
   };
 
   // The Coaching Manual's U7–U8 weekly season plan (free season-plans page), captured 7 Dec 2026.
@@ -307,6 +304,103 @@
     {date:"2026-10-17", day:"Sat 17 Oct", home:"Heathfield & Horam U7 (12)", away:"Tonbridge Junior U7 Bulls and Bears (12)", venue:"Horam Recreation Ground", status:"", tonbridgeAway:true},
     {date:"2026-11-28", day:"Sat 28 Nov", home:"Pembury Athletic Youth U7 Pirates (12)", away:"Tonbridge Junior U7 Bulls and Bears (12)", venue:"Lower Green Recreation Ground", status:"", tonbridgeAway:true}
   ];
+
+  // Racecourse Sportsground pitch plan — captured from the club's own pitch-map tool
+  // (tjfc.co.uk/pitches/racecourse) on 30 Dec 2026. Pitch x/y/w/h/rot are pixel positions
+  // on the base map image below, used to zoom into and highlight the right pitch.
+  const PITCH_MAP = {
+    mapImage: "https://www.tjfc.co.uk/media/pitch/racecourse-map.jpg",
+    mapW: 2422, mapH: 2458,
+    pageUrl: "https://www.tjfc.co.uk/pitches/racecourse",
+    pitches: [
+      {id:"F12",sizeKey:"nine72",w3w:"cube.ranch.stack",x:512,y:868,w:249,h:159,rot:-10},
+      {id:"F5",sizeKey:"full11",w3w:"ideas.print.money",x:344,y:1090,w:208,h:344},
+      {id:"F6",sizeKey:"full11",w3w:"curve.dwell.liner",x:591,y:1084,w:206,h:344},
+      {id:"MF71",sizeKey:"seven",w3w:"thin.jokes.backed",x:830,y:1225,w:124,h:190},
+      {id:"MF72",sizeKey:"seven",w3w:"dogs.transmitted.period",x:996,y:1225,w:124,h:190},
+      {id:"F9",sizeKey:"nine72",w3w:"rapid.zones.marker",x:1176,y:1176,w:159,h:249},
+      {id:"F10",sizeKey:"nine72",w3w:"walks.wounds.sorters",x:1371,y:1173,w:154,h:248},
+      {id:"MF50",sizeKey:"five",w3w:"crush.traded.gone",x:184,y:1528,w:96,h:124},
+      {id:"MF52",sizeKey:"five",w3w:"found.gasp.vivid",x:312,y:1525,w:98,h:127},
+      {id:"MF53",sizeKey:"five",w3w:"pilots.plants.lock",x:445,y:1528,w:98,h:124},
+      {id:"MF56",sizeKey:"five",w3w:"renew.remind.animal",x:568,y:1523,w:96,h:126},
+      {id:"MF58",sizeKey:"five",w3w:"news.kick.glare",x:1044,y:1522,w:138,h:107,rot:0},
+      {id:"MF59",sizeKey:"five",w3w:"wage.slice.await",x:1047,y:1654,w:138,h:107},
+      {id:"MF76",sizeKey:"seven",w3w:"native.raced.bills",x:1390,y:1570,w:123,h:189},
+      {id:"F11",sizeKey:"nine72",w3w:"buyers.noting.spit",x:1553,y:1574,w:154,h:248},
+      {id:"MF75",sizeKey:"seven",w3w:"vent.sofa.spin",x:1223,y:1642,w:124,h:189},
+      {id:"MF51",sizeKey:"five",w3w:"funded.light.intervals",x:167,y:1686,w:126,h:98},
+      {id:"MF54",sizeKey:"five",w3w:"gosh.lake.bucks",x:317,y:1668,w:98,h:126},
+      {id:"MF55",sizeKey:"five",w3w:"send.reduce.loss",x:450,y:1685,w:98,h:126},
+      {id:"MF57",sizeKey:"five",w3w:"loss.booth.reap",x:579,y:1683,w:126,h:98},
+      {id:"F14",sizeKey:"nine72",w3w:"",x:938,y:1784,w:248,h:156},
+      {id:"MF78",sizeKey:"seven",w3w:"trunk.leaps.famed",x:1396,y:1788,w:124,h:189},
+      {id:"F1",sizeKey:"full11",w3w:"winter.folds.fresh",x:204,y:1812,w:206,h:346},
+      {id:"F2",sizeKey:"youth11",w3w:"listed.singer.gifted",x:426,y:1848,w:192,h:311},
+      {id:"F3",sizeKey:"nine72",w3w:"event.runs.hears",x:630,y:1856,w:156,h:248},
+      {id:"MF77",sizeKey:"seven",w3w:"dated.notes.wants",x:1235,y:1865,w:124,h:189},
+      {id:"F4",sizeKey:"nine82",w3w:"bride.obey.pages",x:927,y:1968,w:278,h:173},
+      {id:"MF61",sizeKey:"five",w3w:"",x:891,y:1648,w:125,h:93},
+      {id:"MF60",sizeKey:"five",w3w:"",x:689,y:1578,w:125,h:93}
+    ],
+    sizeClasses: {
+      full11:{size:"100 × 60", goal:"24 × 8", fmt:"11-a-side"},
+      youth11:{size:"90 × 55", goal:"21 × 7", fmt:"11-a-side"},
+      nine82:{size:"82 × 50", goal:"21 × 7", fmt:"9-a-side"},
+      nine72:{size:"72 × 46", goal:"16 × 7", fmt:"9-a-side"},
+      seven:{size:"54 × 36", goal:"12 × 6", fmt:"7-a-side"},
+      five:{size:"36 × 27", goal:"12 × 6", fmt:"5-a-side"}
+    }
+  };
+  const PITCH_BY_ID = new Map(PITCH_MAP.pitches.map(p=>[p.id.replace(/\s+/g,"").toUpperCase(), p]));
+
+  function matchPitchIds(text){
+    if(!text) return [];
+    const found = [];
+    const re = /\b(MF\s?\d{2,3}|F\d{1,2})\b/gi;
+    let m;
+    while((m = re.exec(text))){
+      const norm = m[0].replace(/\s+/g,"").toUpperCase();
+      if(PITCH_BY_ID.has(norm) && !found.includes(norm)) found.push(norm);
+    }
+    return found;
+  }
+
+  function buildPitchMapSVG(ids){
+    const pitches = ids.map(id=>PITCH_BY_ID.get(id)).filter(Boolean);
+    if(!pitches.length) return "";
+    const pad = 260;
+    let minX=Infinity, minY=Infinity, maxX=-Infinity, maxY=-Infinity;
+    pitches.forEach(p=>{
+      const cx=p.x+p.w/2, cy=p.y+p.h/2;
+      const r = Math.sqrt(p.w*p.w+p.h*p.h)/2;
+      minX=Math.min(minX,cx-r); maxX=Math.max(maxX,cx+r);
+      minY=Math.min(minY,cy-r); maxY=Math.max(maxY,cy+r);
+    });
+    minX=Math.max(0,minX-pad); minY=Math.max(0,minY-pad);
+    maxX=Math.min(PITCH_MAP.mapW,maxX+pad); maxY=Math.min(PITCH_MAP.mapH,maxY+pad);
+    const vw=maxX-minX, vh=maxY-minY;
+    const marks = pitches.map(p=>{
+      const cx=p.x+p.w/2, cy=p.y+p.h/2;
+      const rot = p.rot||0;
+      return `<rect x="${p.x}" y="${p.y}" width="${p.w}" height="${p.h}" rx="6" fill="none" stroke="#ff3b30" stroke-width="10" transform="rotate(${rot} ${cx} ${cy})"/>
+        <text x="${cx}" y="${cy}" text-anchor="middle" dominant-baseline="middle" font-size="46" font-weight="700" fill="#ff3b30" stroke="#fff" stroke-width="5" paint-order="stroke" transform="rotate(${rot} ${cx} ${cy})">${esc(p.id)}</text>`;
+    }).join("");
+    return `<svg viewBox="${minX} ${minY} ${vw} ${vh}" class="pitch-mini-map" role="img" aria-label="Pitch location at Racecourse Sportsground">
+      <image href="${PITCH_MAP.mapImage}" x="0" y="0" width="${PITCH_MAP.mapW}" height="${PITCH_MAP.mapH}" preserveAspectRatio="xMidYMid slice"/>
+      ${marks}
+    </svg>`;
+  }
+
+  function pitchInfoLine(ids){
+    return ids.map(id=>{
+      const p = PITCH_BY_ID.get(id);
+      if(!p) return "";
+      const sc = PITCH_MAP.sizeClasses[p.sizeKey];
+      const w3wLink = p.w3w ? ` · <a href="https://what3words.com/${encodeURIComponent(p.w3w)}" target="_blank" rel="noopener">what3words ↗</a>` : "";
+      return `<div class="pitch-info-row"><strong>${esc(p.id)}</strong>${sc ? ` — ${esc(sc.fmt)}, ${esc(sc.size)}m` : ""}${w3wLink}</div>`;
+    }).join("");
+  }
 
   let state = { day:"Saturday", data:{Saturday:null, Sunday:null}, selected:new Set(PINNED), search:"", upcomingOnly:true };
 
@@ -501,6 +595,13 @@
           if(w.note) parts.push(w.note);
           shareBtn = `<button type="button" class="copy-btn" data-text="${esc(parts.join(" · "))}">Copy for parents</button>`;
         }
+        const pitchIds = (cat.status==="home") ? matchPitchIds(cat.pitch) : [];
+        const mapToggle = pitchIds.length ? `<details class="pitch-toggle">
+            <summary>📍 ${pitchIds.length>1?"View pitches":"View pitch"} on the Racecourse map</summary>
+            ${pitchInfoLine(pitchIds)}
+            ${buildPitchMapSVG(pitchIds)}
+            <div class="pitch-map-link"><a href="${PITCH_MAP.pageUrl}" target="_blank" rel="noopener">Full ground map &amp; parking ↗</a></div>
+          </details>` : "";
         return `<div class="week-row">
           <div class="week-date">${esc(dateDisplay)}</div>
           <div class="week-badge"><span class="badge ${badge.cls}">${esc(badge.label)}</span></div>
@@ -510,6 +611,7 @@
             ${w.note ? `<span class="note">${esc(w.note)}</span>` : ""}
             ${fxHtml}
             ${shareBtn}
+            ${mapToggle}
           </div>
         </div>`;
       }).join("");
@@ -636,6 +738,13 @@
   .copy-btn:hover{background:var(--accent-soft);}
   .copy-btn:disabled{opacity:0.75;cursor:default;}
   .empty, .empty-sub{color:var(--muted);font-size:14px;padding:10px 0;}
+  .pitch-toggle{width:100%;margin-top:4px;}
+  .pitch-toggle summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--accent);list-style:none;}
+  .pitch-toggle summary::-webkit-details-marker{display:none;}
+  .pitch-toggle summary:hover{text-decoration:underline;}
+  .pitch-info-row{font-size:13px;color:var(--ink);margin-top:8px;}
+  .pitch-mini-map{width:100%;max-width:440px;display:block;margin-top:8px;border-radius:10px;border:1px solid var(--line);background:#dce8d8;}
+  .pitch-map-link{font-size:12.5px;margin-top:6px;}
   @media (max-width:560px){
     .week-row{grid-template-columns:90px 90px 1fr;}
   }
